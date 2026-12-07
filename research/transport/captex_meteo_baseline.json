@@ -1,0 +1,149 @@
+{
+  "dataset": "CAPTEX Release 2",
+  "biological_validity": "inert_tracer_not_pathogen",
+  "hysplit": "HYSPLIT_NOT_AVAILABLE",
+  "q1_claim": false,
+  "constant_bearing_deg": 60.0,
+  "split": "ordered_rows_70_30",
+  "n_train": 276,
+  "n_holdout": 119,
+  "wind_source": {
+    "ok": true,
+    "site": "captex_dayton",
+    "store": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-240x121_equiangular_with_poles_conservative.zarr",
+    "cds_login": false,
+    "n_rows": 2240,
+    "n_time": 16,
+    "variables": {
+      "u10": "10m_u_component_of_wind",
+      "v10": "10m_v_component_of_wind"
+    },
+    "grid_note": "WeatherBench2 6-hourly ~1.5\u00b0 (240x121); not nursery microclimate.",
+    "licence": "Contains modified Copernicus Climate Change Service information [2026]. ERA5 remains a C3S product; WeatherBench 2 / ARCO is a redistribution. Weather is not a disease label.",
+    "dns_patch": "aiohttp_threaded_resolver"
+  },
+  "mean_era5_bearing_holdout_deg": 329.37378706530274,
+  "mean_era5_speed_holdout_kmh": 8.492986478122308,
+  "constant_60_puff": {
+    "n": 119,
+    "n_detect": 78,
+    "n_pred_positive": 119,
+    "n_both_positive": 78,
+    "zero_obs_frac": 0.3445378151260504,
+    "zero_pred_frac": 0.0,
+    "correlation_log": -0.33846203690806664,
+    "rmse_log": 3.4368396550792206,
+    "mae": 174.51008111739037,
+    "fac2_detects": 0.05128205128205128,
+    "fb": -1.7170300934562188,
+    "nmse": 38.70591773517406,
+    "correlation_log_detects_only": -0.053579361364232934,
+    "rmse_log_detects_only": 3.7490472819457015,
+    "mae_detects_only": 257.18614938344155,
+    "parameters": {
+      "bearing": 60.0,
+      "speed": 20,
+      "growth": 4,
+      "scale": 25.14429414671059
+    }
+  },
+  "meteo_time_varying_puff": {
+    "n": 119,
+    "n_detect": 78,
+    "n_pred_positive": 33,
+    "n_both_positive": 8,
+    "zero_obs_frac": 0.3445378151260504,
+    "zero_pred_frac": 0.7226890756302521,
+    "correlation_log": -0.13179155694399255,
+    "rmse_log": 4.164940371767152,
+    "mae": 174.48312122849964,
+    "fac2_detects": 0.0,
+    "fb": -1.9998360675842204,
+    "nmse": 75354.33827978505,
+    "correlation_log_detects_only": -0.2443669634342959,
+    "rmse_log_detects_only": 5.144376633605196,
+    "mae_detects_only": 266.1938489393468,
+    "parameters": {
+      "scale": 104.1031271988772,
+      "bearing": "era5_time_varying",
+      "speed": "era5_time_varying"
+    }
+  },
+  "constant_60_wind_vector": {
+    "n": 119,
+    "n_detect": 78,
+    "n_pred_positive": 78,
+    "n_both_positive": 42,
+    "zero_obs_frac": 0.3445378151260504,
+    "zero_pred_frac": 0.3445378151260504,
+    "correlation_log": -0.29912204907678996,
+    "rmse_log": 3.5800753527968476,
+    "mae": 173.92357689489546,
+    "fac2_detects": 0.11904761904761904,
+    "fb": -1.8239361648709043,
+    "nmse": 65.20272287331133,
+    "correlation_log_detects_only": -0.07993410445435646,
+    "rmse_log_detects_only": 4.100228995332483,
+    "mae_detects_only": 260.0991280836504,
+    "parameters": {
+      "bearing": 60.0,
+      "speed": 30,
+      "growth": 4,
+      "scale": 15.530503330129578
+    }
+  },
+  "meteo_time_varying_wind_vector": {
+    "n": 119,
+    "n_detect": 78,
+    "n_pred_positive": 0,
+    "n_both_positive": 0,
+    "zero_obs_frac": 0.3445378151260504,
+    "zero_pred_frac": 1.0,
+    "correlation_log": null,
+    "rmse_log": 4.167124914368028,
+    "mae": 174.48403361344538,
+    "fac2_detects": null,
+    "fb": -2.0,
+    "nmse": null,
+    "correlation_log_detects_only": null,
+    "rmse_log_detects_only": 5.147101096212965,
+    "mae_detects_only": 266.20000000000005,
+    "parameters": {
+      "scale": 0.0,
+      "bearing": "era5_time_varying",
+      "speed": "era5_time_varying"
+    }
+  },
+  "meteo_euler_trajectory_puff": {
+    "n": 119,
+    "n_detect": 78,
+    "n_pred_positive": 115,
+    "n_both_positive": 75,
+    "zero_obs_frac": 0.3445378151260504,
+    "zero_pred_frac": 0.03361344537815126,
+    "correlation_log": -0.13042375189418648,
+    "rmse_log": 4.1649817728009015,
+    "mae": 174.484686838899,
+    "fac2_detects": 0.0,
+    "fb": -1.9998724762174176,
+    "nmse": 96868.72083869668,
+    "correlation_log_detects_only": -0.18274630971451022,
+    "rmse_log_detects_only": 5.144396513321985,
+    "mae_detects_only": 266.19625480462366,
+    "parameters": {
+      "scale": 137.55822077185593,
+      "advection": "euler_source_uv"
+    }
+  },
+  "ordered_holdout_corr_improves": {
+    "puff_time_varying_vs_constant_60": true,
+    "wind_vector_time_varying_vs_constant_60": false,
+    "trajectory_puff_vs_constant_60": true
+  },
+  "limitations": [
+    "Not HYSPLIT. Source-cell u/v only (no vertical motion, no mixing height).",
+    "WeatherBench2 6-hourly ~1.5\u00b0 winds if extract succeeded; stub if not.",
+    "Ordered holdout remains a late-time split; meteorology cannot invent HYSPLIT.",
+    "CAPTEX skill is not Indian crop-disease skill."
+  ]
+}

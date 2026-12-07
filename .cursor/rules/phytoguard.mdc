@@ -1,0 +1,15 @@
+---
+description: PhytoGuard research lab constraints
+alwaysApply: true
+---
+
+# PhytoGuard
+
+This is a research lab, not an operational warning product.
+
+- Do not train disease models until `research/decisions/go_nogo.md` records a data gate.
+- Do not invent disease labels or link CAPTEX tracer skill to Indian crop infection.
+- Do not auto-prescribe pesticides from a model probability.
+- Chronological splits only for time-series disease data; no random mixing of adjacent weeks.
+- Transport and disease modules are independently validated. Fusion is a result only when source, pathogen, location, and time are compatible.
+- Coffee in Chikkamagaluru is not locked; crop choice follows the strongest dated incidence table.

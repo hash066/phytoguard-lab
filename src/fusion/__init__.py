@@ -1,0 +1,1 @@
+from .policy import fusion_allowed, FusionDecision

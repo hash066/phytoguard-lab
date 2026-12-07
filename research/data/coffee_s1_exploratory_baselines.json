@@ -1,0 +1,42 @@
+{
+  "publication_run": false,
+  "n_train": 21,
+  "n_test": 21,
+  "held_out_season": "2019",
+  "prevalence_test": 0.9523809523809523,
+  "note": "Exploratory CCRI S1 only (n=44, one nursery, 2018 train / 2019 test). Not independent validation. Not Q1-ready. Not operational.",
+  "models": {
+    "linear_regression": {
+      "regression": {
+        "mae": 9.435092995156818,
+        "rmse": 11.140231865601491,
+        "r2": -1.7938145233009921
+      }
+    },
+    "random_forest": {
+      "regression": {
+        "mae": 9.268115036848073,
+        "rmse": 10.72696887678192,
+        "r2": -1.5903780517883068
+      }
+    },
+    "hgb_standin": {
+      "regression": {
+        "mae": 9.258775510204082,
+        "rmse": 11.077076531729658,
+        "r2": -1.7622273626359517
+      }
+    },
+    "xgboost": {
+      "regression": {
+        "mae": 9.770926012311664,
+        "rmse": 11.141237367881228,
+        "r2": -1.7943188779110115
+      }
+    },
+    "logistic_outbreak": {
+      "pr_auc": 1.0000000000000002,
+      "brier": 0.19762793853225946
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "ok": true,
+    "site": "ccri_balehonnur",
+    "store": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-240x121_equiangular_with_poles_conservative.zarr",
+    "cds_login": false,
+    "n_rows": 2196,
+    "n_time": 2196,
+    "nearest_cell": {"lat": 13.5, "lon": 75.0},
+    "d2m_finite_frac": 0.0,
+    "variables": {
+      "t2m": "2m_temperature",
+      "d2m": "2m_dewpoint_temperature",
+      "u10": "10m_u_component_of_wind",
+      "v10": "10m_v_component_of_wind",
+      "tp": "total_precipitation_6hr"
+    },
+    "grid_note": "WeatherBench2 6-hourly ~1.5° (240x121); not nursery microclimate.",
+    "licence": "Contains modified Copernicus Climate Change Service information [2026]. ERA5 remains a C3S product; WeatherBench 2 / ARCO is a redistribution. Weather is not a disease label.",
+    "dns_patch": "aiohttp_threaded_resolver",
+    "weekly_rows": 44
+  },
+  {
+    "ok": true,
+    "site": "captex_dayton",
+    "store": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-240x121_equiangular_with_poles_conservative.zarr",
+    "cds_login": false,
+    "n_rows": 2240,
+    "n_time": 16,
+    "variables": {
+      "u10": "10m_u_component_of_wind",
+      "v10": "10m_v_component_of_wind"
+    },
+    "grid_note": "WeatherBench2 6-hourly ~1.5° (240x121); not nursery microclimate.",
+    "licence": "Contains modified Copernicus Climate Change Service information [2026]. ERA5 remains a C3S product; WeatherBench 2 / ARCO is a redistribution. Weather is not a disease label.",
+    "dns_patch": "aiohttp_threaded_resolver"
+  }
+]

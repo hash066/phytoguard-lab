@@ -1,0 +1,10 @@
+numpy>=1.26,<2.4
+pandas>=2.2
+scikit-learn>=1.5
+xgboost>=2.0
+pytest>=8.0
+xarray>=2024.1
+zarr>=2.16
+gcsfs>=2024.2
+fsspec>=2024.2
+dask>=2024.1

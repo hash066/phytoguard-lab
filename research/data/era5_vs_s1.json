@@ -1,0 +1,91 @@
+{
+  "n_weeks_joined": 44,
+  "crop_lock": false,
+  "q1_claim": false,
+  "weather_is_not_a_disease_label": true,
+  "incidence_unused": true,
+  "site": "CCRI Balehonnur on-site S1 vs ERA5 (WeatherBench2 1.5\u00b0 6h unless stub)",
+  "licence": "Contains modified Copernicus Climate Change Service information [2026]. ERA5 remains a C3S product; WeatherBench 2 / ARCO is a redistribution. Weather is not a disease label.",
+  "pairs": {
+    "rainfall_mm": {
+      "n": 44,
+      "pearson": 0.3627023061734863,
+      "bias_era5_minus_s1": -23.478958209090912,
+      "rmse": 148.94815086777086,
+      "mae": 97.63602961818184,
+      "s1_mean": 137.82863636363638,
+      "era5_mean": 114.34967815454546
+    },
+    "tmin_c": {
+      "n": 44,
+      "pearson": 0.06673263745897727,
+      "bias_era5_minus_s1": 3.619535886363637,
+      "rmse": 4.718497591742802,
+      "mae": 4.19530915909091,
+      "s1_mean": 20.16,
+      "era5_mean": 23.779535886363636
+    },
+    "tmax_c": {
+      "n": 44,
+      "pearson": -0.36455251622649953,
+      "bias_era5_minus_s1": -2.6711740227272727,
+      "rmse": 4.060882608036189,
+      "mae": 3.402223749999999,
+      "s1_mean": 29.069772727272724,
+      "era5_mean": 26.39859870454546
+    },
+    "rh_morning_vs_era5_daily_max": {
+      "n": 0,
+      "pearson": null,
+      "bias_era5_minus_s1": null,
+      "rmse": null,
+      "mae": null
+    },
+    "rh_morning_vs_era5_00_06utc": {
+      "n": 0,
+      "pearson": null,
+      "bias_era5_minus_s1": null,
+      "rmse": null,
+      "mae": null
+    },
+    "rh_evening_vs_era5_daily_min": {
+      "n": 0,
+      "pearson": null,
+      "bias_era5_minus_s1": null,
+      "rmse": null,
+      "mae": null
+    },
+    "rh_evening_vs_era5_12_18utc": {
+      "n": 0,
+      "pearson": null,
+      "bias_era5_minus_s1": null,
+      "rmse": null,
+      "mae": null
+    }
+  },
+  "iso_week_note": "standard_week is mapped as ISO week, same as src.disease.coffee_s1. 2018 ISO and Indian SMW align; 2019 SMW may differ by ~1 day.",
+  "extract": {
+    "ok": true,
+    "site": "ccri_balehonnur",
+    "store": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-240x121_equiangular_with_poles_conservative.zarr",
+    "cds_login": false,
+    "n_rows": 2196,
+    "n_time": 2196,
+    "variables": {
+      "t2m": "2m_temperature",
+      "d2m": "2m_dewpoint_temperature",
+      "u10": "10m_u_component_of_wind",
+      "v10": "10m_v_component_of_wind",
+      "tp": "total_precipitation_6hr"
+    },
+    "grid_note": "WeatherBench2 6-hourly ~1.5\u00b0 (240x121); not nursery microclimate.",
+    "licence": "Contains modified Copernicus Climate Change Service information [2026]. ERA5 remains a C3S product; WeatherBench 2 / ARCO is a redistribution. Weather is not a disease label.",
+    "dns_patch": "aiohttp_threaded_resolver",
+    "weekly_rows": 44,
+    "d2m_finite_frac": 0.0,
+    "nearest_cell": {
+      "lat": 13.5,
+      "lon": 75.0
+    }
+  }
+}

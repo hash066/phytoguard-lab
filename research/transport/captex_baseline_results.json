@@ -1,0 +1,47 @@
+{
+  "dataset": "CAPTEX Release 2",
+  "source_file": "D:\\Leave\\EL\\AIML\\third_party\\phytoguard\\data\\noaa\\captex2_meas.txt",
+  "sha256": "3e912f72f6ecd5a7f81f3f5419aaf53698bb6f8a171614daeb61e9c96ddadd19",
+  "n_total": 395,
+  "n_train": 276,
+  "n_holdout": 119,
+  "split": "ordered_rows_70_30_same_as_phytoguard",
+  "hysplit": "HYSPLIT_NOT_AVAILABLE",
+  "biological_validity": "inert_tracer_not_pathogen",
+  "zero_baseline_rmse_log": 4.167124914368028,
+  "wind_vector_holdout": {
+    "correlation_log": -0.29912204907678996,
+    "rmse_log": 3.5800753527968476,
+    "mae": 173.92357689489546,
+    "fac2_detects": 0.11904761904761904,
+    "fb": -1.8239361648709043,
+    "nmse": 65.20272287331133,
+    "parameters": {
+      "bearing": 60,
+      "speed": 30,
+      "growth": 4,
+      "scale": 15.530503330129578
+    }
+  },
+  "gaussian_puff_holdout": {
+    "correlation_log": -0.33846203690806664,
+    "rmse_log": 3.4368396550792206,
+    "mae": 174.51008111739037,
+    "fac2_detects": 0.05128205128205128,
+    "fb": -1.7170300934562188,
+    "nmse": 38.70591773517406,
+    "parameters": {
+      "bearing": 60,
+      "speed": 20,
+      "growth": 4,
+      "scale": 25.14429414671059
+    }
+  },
+  "puff_correlation_positive": false,
+  "puff_beats_wind_rmse_log": true,
+  "limitations": [
+    "Coarser grid than phytoguard JS search; numbers may differ slightly from benchmarks/report.json.",
+    "CAPTEX cannot validate Indian crop disease.",
+    "HYSPLIT comparison is pending registration."
+  ]
+}

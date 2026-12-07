@@ -1,0 +1,16 @@
+{
+  "installed_at": "2026-10-17",
+  "source": "D:/Leave/EL/AIML/third_party/ECC",
+  "profile": "minimal",
+  "target": "cursor",
+  "method": "local adapter copy (install.sh not executed; Windows + unreviewed remote installer policy)",
+  "agents": [
+    "ecc-planner",
+    "ecc-code-reviewer",
+    "ecc-python-reviewer",
+    "ecc-mle-reviewer",
+    "ecc-security-reviewer",
+    "ecc-architect"
+  ],
+  "orchestration": "Cursor Task DAG documented in research/missions.md; ECC DevFleet is Claude Code-native"
+}
